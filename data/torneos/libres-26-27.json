@@ -31,7 +31,7 @@
   { "id": "eq-23", "nombre": "Barrio Evita FC", "escudo": "assets/img/ESCUDOS TERMINADOS/LIBRES/barrio-evita.png" },
   { "id": "eq-24", "nombre": "Humildes FC", "escudo": "assets/img/ESCUDOS TERMINADOS/LIBRES/humildes.png" },
   { "id": "eq-25", "nombre": "Kiosco Los Hermanitos", "escudo": "assets/img/ESCUDOS TERMINADOS/LIBRES/kiosco-los-hermanitos.png" },
-  { "id": "eq-26", "nombre": "Las Tortu", "escudo": "assets/img/ESCUDOS TERMINADOS/LIBRES/las-tortu.png" },
+  { "id": "eq-26", "nombre": "Las Tortus", "escudo": "assets/img/ESCUDOS TERMINADOS/LIBRES/las-tortu.png" },
   { "id": "eq-27", "nombre": "Moncholo's FC", "escudo": "assets/img/ESCUDOS TERMINADOS/LIBRES/moncholos.png" },
   { "id": "eq-28", "nombre": "Los 3 Pinos", "escudo": "assets/img/ESCUDOS TERMINADOS/LIBRES/los-3-pinos.png" },
   { "id": "eq-29", "nombre": "Kiosco Del Parque", "escudo": "assets/img/ESCUDOS TERMINADOS/LIBRES/kiosco-del-parque.png" },
@@ -388,7 +388,15 @@
           "equipoB": "eq-52",
           "fecha": "2026-11-27",
           "hora": "21:00",
-          "estado": "programado"
+          "estado": "jugado",
+          "resultado": {
+          "golesA": 1,
+          "golesB": 1
+          },
+          "penales": {
+          "golesA": 4,
+          "golesB": 3
+          }
         }
       ],
     "goleadores": []
@@ -406,14 +414,62 @@
           "equipoB": "eq-35",
           "fecha": "2026-11-27",
           "hora": "21:50",
-          "estado": "programado"
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 2,
+            "golesB": 1
+          }
         },
         {
-          "id": "p-2-3",
+          "id": "p-2-2",
           "equipoA": "eq-15",
           "equipoB": "eq-13",
           "fecha": "2026-11-27",
           "hora": "23:30",
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 4,
+            "golesB": 0
+          }
+        },
+        {
+          "id": "p-2-4",
+          "equipoA": "eq-26",
+          "equipoB": "eq-28",
+          "fecha": "2026-11-30",
+          "hora": "21:00",
+          "estado": "programado"
+        },
+        {
+          "id": "p-2-5",
+          "equipoA": "eq-7",
+          "equipoB": "eq-30",
+          "fecha": "2026-11-30",
+          "hora": "22:40",
+          "estado": "programado"
+        },
+        {
+          "id": "p-2-6",
+          "equipoA": "eq-17",
+          "equipoB": "eq-31",
+          "fecha": "2026-11-30",
+          "hora": "23:30",
+          "estado": "programado"
+        },
+        {
+          "id": "p-2-8",
+          "equipoA": "eq-45",
+          "equipoB": "eq-47",
+          "fecha": "2026-12-1",
+          "hora": "21:00",
+          "estado": "programado"
+        },
+        {
+          "id": "p-2-11",
+          "equipoA": "eq-32",
+          "equipoB": "eq-2",
+          "fecha": "2026-12-2",
+          "hora": "21:00",
           "estado": "programado"
         }
       ],
@@ -426,11 +482,63 @@
       "orden": 2,
       "numero": 2,
       "partidos": [
-              {
-          "id": "p-2-4",
+        {
+          "id": "p-2-3",
           "equipoA": "eq-23",
           "equipoB": "eq-18",
           "fecha": "2026-11-27",
+          "hora": "00:20",
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 1,
+            "golesB": 3
+          }
+        },
+        {
+          "id": "p-2-7",
+          "equipoA": "eq-41",
+          "equipoB": "eq-40",
+          "fecha": "2026-11-30",
+          "hora": "00:20",
+          "estado": "programado"
+        },
+        {
+          "id": "p-2-9",
+          "equipoA": "eq-12",
+          "equipoB": "eq-29",
+          "fecha": "2026-12-1",
+          "hora": "23:30",
+          "estado": "programado"
+        },
+        {
+          "id": "p-2-10",
+          "equipoA": "eq-50",
+          "equipoB": "eq-43",
+          "fecha": "2026-12-1",
+          "hora": "00:20",
+          "estado": "programado"
+        },
+        {
+          "id": "p-2-12",
+          "equipoA": "eq-46",
+          "equipoB": "eq-6",
+          "fecha": "2026-12-2",
+          "hora": "22:40",
+          "estado": "programado"
+        },
+        {
+          "id": "p-2-13",
+          "equipoA": "eq-21",
+          "equipoB": "eq-11",
+          "fecha": "2026-12-2",
+          "hora": "23:30",
+          "estado": "programado"
+        },
+        {
+          "id": "p-2-14",
+          "equipoA": "eq-25",
+          "equipoB": "eq-16",
+          "fecha": "2026-12-2",
           "hora": "00:20",
           "estado": "programado"
         }
