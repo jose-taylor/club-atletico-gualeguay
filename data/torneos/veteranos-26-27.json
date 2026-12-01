@@ -71,6 +71,10 @@
           "resultado": {
             "golesA": 2,
             "golesB": 2
+          },
+          "penales": {
+            "golesA": 4,
+            "golesB": 3
           }
         },
         {
