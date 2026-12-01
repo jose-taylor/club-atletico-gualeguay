@@ -67,7 +67,11 @@
           "equipoB": "eq-10",
           "fecha": "2026-11-30",
           "hora": "21:50",
-          "estado": "programado"
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 2,
+            "golesB": 2
+          }
         },
         {
           "id": "p-1-4",
