@@ -191,8 +191,16 @@ test("build: las noticias nuevas (id mayor) aparecen primero", () => {
 
 test("build: el resultado por penales no pincha los goles de la tanda", () => {
   const html = leer("index.html");
-  assert.match(html, /badge pen">Ganador por penales<\/span>/);
+  // La home solo lista los 5 resultados más recientes: que haya o no un partido
+  // con penales depende de los datos del día. Lo que nunca puede aparecer es
+  // el texto roto de versiones anteriores.
   assert.doesNotMatch(html, /undefined-undefined|\d+-\d+ pen\./);
+  // Si la home muestra penales, el aviso va como badge del equipo ganador.
+  if (html.includes("Ganador por penales")) {
+    assert.match(html, /badge pen">Ganador por penales<\/span>/);
+  }
+  // La ubicación exacta del badge se prueba con datos controlados en
+  // test/render.test.js, sin depender de cuáles son los últimos resultados.
 });
 
 test("build: la home muestra las 2 noticias con id más alto", () => {
