@@ -83,7 +83,15 @@
           "equipoB": "eq-19",
           "fecha": "2026-12-1",
           "hora": "21:50",
-          "estado": "programado"
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 2,
+            "golesB": 2
+          },
+          "penales": {
+            "golesA": 3,
+            "golesB": 4
+          }
         },
         {
           "id": "p-1-5",
@@ -91,7 +99,11 @@
           "equipoB": "eq-22",
           "fecha": "2026-12-1",
           "hora": "22:30",
-          "estado": "programado"
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 3,
+            "golesB": 2
+          }
         },
         {
           "id": "p-1-6",
@@ -99,7 +111,11 @@
           "equipoB": "eq-9",
           "fecha": "2026-12-2",
           "hora": "21:50",
-          "estado": "programado"
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 0,
+            "golesB": 2
+          }
         },
         {
           "id": "p-1-7",

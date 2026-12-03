@@ -474,13 +474,33 @@
           "equipoB": "eq-47",
           "fecha": "2026-12-1",
           "hora": "21:00",
-          "estado": "programado"
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 2,
+            "golesB": 0
+          }
         },
         {
           "id": "p-2-11",
           "equipoA": "eq-32",
           "equipoB": "eq-2",
           "fecha": "2026-12-2",
+          "hora": "21:00",
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 2,
+            "golesB": 2
+          },
+          "penales": {
+          "golesA": 3,
+          "golesB": 4
+          }
+        },
+        {
+          "id": "p-2-15",
+          "equipoA": "eq-10",
+          "equipoB": "eq-52",
+          "fecha": "2026-12-3",
           "hora": "21:00",
           "estado": "programado"
         }
@@ -524,7 +544,10 @@
           "equipoB": "eq-29",
           "fecha": "2026-12-1",
           "hora": "23:30",
-          "estado": "programado"
+          "resultado": {
+            "golesA": 1,
+            "golesB": 0
+          }
         },
         {
           "id": "p-2-10",
@@ -532,7 +555,10 @@
           "equipoB": "eq-43",
           "fecha": "2026-12-1",
           "hora": "00:20",
-          "estado": "programado"
+          "resultado": {
+            "golesA": 0,
+            "golesB": 1
+          }
         },
         {
           "id": "p-2-12",
@@ -540,7 +566,10 @@
           "equipoB": "eq-6",
           "fecha": "2026-12-2",
           "hora": "22:40",
-          "estado": "programado"
+          "resultado": {
+            "golesA": 1,
+            "golesB": 0
+          }
         },
         {
           "id": "p-2-13",
@@ -548,13 +577,39 @@
           "equipoB": "eq-11",
           "fecha": "2026-12-2",
           "hora": "23:30",
-          "estado": "programado"
+          "resultado": {
+            "golesA": 1,
+            "golesB": 1
+          },
+          "penales": {
+            "golesA": 3,
+            "golesB": 4
+          }
         },
         {
           "id": "p-2-14",
           "equipoA": "eq-25",
           "equipoB": "eq-16",
           "fecha": "2026-12-2",
+          "hora": "00:20",
+          "resultado": {
+            "golesA": 0,
+            "golesB": 1
+          }
+        },
+        {
+          "id": "p-2-16",
+          "equipoA": "eq-48",
+          "equipoB": "eq-51",
+          "fecha": "2026-12-3",
+          "hora": "23:30",
+          "estado": "programado"
+        },
+        {
+          "id": "p-2-17",
+          "equipoA": "eq-20",
+          "equipoB": "eq-3",
+          "fecha": "2026-12-3",
           "hora": "00:20",
           "estado": "programado"
         }
