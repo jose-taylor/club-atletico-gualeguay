@@ -544,6 +544,7 @@
           "equipoB": "eq-29",
           "fecha": "2026-12-1",
           "hora": "23:30",
+          "estado": "jugado",
           "resultado": {
             "golesA": 1,
             "golesB": 0
@@ -555,6 +556,7 @@
           "equipoB": "eq-43",
           "fecha": "2026-12-1",
           "hora": "00:20",
+          "estado": "jugado",
           "resultado": {
             "golesA": 0,
             "golesB": 1
@@ -566,6 +568,7 @@
           "equipoB": "eq-6",
           "fecha": "2026-12-2",
           "hora": "22:40",
+          "estado": "jugado",
           "resultado": {
             "golesA": 1,
             "golesB": 0
@@ -577,6 +580,7 @@
           "equipoB": "eq-11",
           "fecha": "2026-12-2",
           "hora": "23:30",
+          "estado": "jugado",
           "resultado": {
             "golesA": 1,
             "golesB": 1
@@ -592,6 +596,7 @@
           "equipoB": "eq-16",
           "fecha": "2026-12-2",
           "hora": "00:20",
+          "estado": "jugado",
           "resultado": {
             "golesA": 0,
             "golesB": 1
