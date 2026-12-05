@@ -502,7 +502,43 @@
           "equipoB": "eq-52",
           "fecha": "2026-12-3",
           "hora": "21:00",
-          "estado": "programado"
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 2,
+            "golesB": 0
+          }        
+        },
+        {
+          "id": "p-2-18",
+          "equipoA": "eq-24",
+          "equipoB": "eq-34",
+          "fecha": "2026-12-7",
+          "hora": "21:00",
+          "estado": "programado"        
+        },
+        {
+          "id": "p-2-19",
+          "equipoA": "eq-49",
+          "equipoB": "eq-42",
+          "fecha": "2026-12-7",
+          "hora": "22:40",
+          "estado": "programado"        
+        },
+        {
+          "id": "p-2-22",
+          "equipoA": "eq-44",
+          "equipoB": "eq-5",
+          "fecha": "2026-12-8",
+          "hora": "21:00",
+          "estado": "programado"        
+        },
+        {
+          "id": "p-2-25",
+          "equipoA": "eq-38",
+          "equipoB": "eq-36",
+          "fecha": "2026-12-9",
+          "hora": "21:00",
+          "estado": "programado"        
         }
       ],
   "goleadores": []
@@ -608,13 +644,52 @@
           "equipoB": "eq-51",
           "fecha": "2026-12-3",
           "hora": "23:30",
-          "estado": "programado"
-        },
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 3,
+            "golesB": 1
+          }},
         {
           "id": "p-2-17",
           "equipoA": "eq-20",
           "equipoB": "eq-3",
           "fecha": "2026-12-3",
+          "hora": "00:20",
+          "estado": "jugado",
+          "resultado": {
+          "golesA": 2,
+          "golesB": 4
+          }
+        },
+        {
+          "id": "p-2-20",
+          "equipoA": "eq-37",
+          "equipoB": "eq-22",
+          "fecha": "2026-12-7",
+          "hora": "23:30",
+          "estado": "programado"
+        },
+        {
+          "id": "p-2-21",
+          "equipoA": "eq-8",
+          "equipoB": "eq-4",
+          "fecha": "2026-12-7",
+          "hora": "00:20",
+          "estado": "programado"
+        },
+        {
+          "id": "p-2-23",
+          "equipoA": "eq-39",
+          "equipoB": "eq-27",
+          "fecha": "2026-12-8",
+          "hora": "23:30",
+          "estado": "programado"
+        },
+        {
+          "id": "p-2-24",
+          "equipoA": "eq-19",
+          "equipoB": "eq-1",
+          "fecha": "2026-12-8",
           "hora": "00:20",
           "estado": "programado"
         }
