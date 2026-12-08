@@ -151,8 +151,8 @@
           "hora": "21:50",
           "estado": "jugado",
           "resultado": {
-            "golesA": 5,
-            "golesB": 0
+            "golesA": 0,
+            "golesB": 5
           }       
         },
         {
