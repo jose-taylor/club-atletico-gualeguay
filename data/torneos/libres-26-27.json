@@ -59,6 +59,95 @@
   { "id": "eq-52", "nombre": "Pasito a pasito", "escudo": "assets/img/ESCUDOS TERMINADOS/LIBRES/pasito-a-pasito.png" }
 
   ],
+  "goleadores": [
+    { "jugador": "BORJA, DYLAN", "equipoId": "eq-26", "goles": 4 },
+    { "jugador": "FIGUEROA, LAUTARO", "equipoId": "eq-11", "goles": 4 },
+    { "jugador": "YERI, FELIX", "equipoId": "eq-21", "goles": 3 },
+    { "jugador": "FELTES, ARIEL", "equipoId": "eq-15", "goles": 3 },
+    { "jugador": "LOPEZ, SANTIAGO", "equipoId": "eq-18", "goles": 3 },
+    { "jugador": "LUQUES, FABIAN", "equipoId": "eq-40", "goles": 3 },
+    { "jugador": "CASTRO, NICOLAS", "equipoId": "eq-46", "goles": 2 },
+    { "jugador": "PICCOLI, TOMAS", "equipoId": "eq-14", "goles": 2 },
+    { "jugador": "ROMERO, RODRIGO", "equipoId": "eq-29", "goles": 2 },
+    { "jugador": "GONZALEZ, ANGEL", "equipoId": "eq-7", "goles": 2 },
+    { "jugador": "MOREYRA, ADRIAN", "equipoId": "eq-17", "goles": 2 },
+    { "jugador": "REYES BRUCHI, TOMAS", "equipoId": "eq-16", "goles": 2 },
+    { "jugador": "ANDINO, JORGE", "equipoId": "eq-10", "goles": 2 },
+    { "jugador": "ALMEIDA, ELIAS", "equipoId": "eq-3", "goles": 2 },
+    { "jugador": "GUDIÑO, JOSE", "equipoId": "eq-20", "goles": 2 },
+    { "jugador": "TOLEDANO, CRISTIAN", "equipoId": "eq-20", "goles": 2 },
+    { "jugador": "SCHEFFER, AYRTON", "equipoId": "eq-37", "goles": 2 },
+    { "jugador": "BRAVO JOAQUIN", "equipoId": "eq-4", "goles": 2 },
+    { "jugador": "MORINICO MATEO", "equipoId": "eq-42", "goles": 2 },
+    { "jugador": "MARTINEZ, LEONEL", "equipoId": "eq-12", "goles": 1 },
+    { "jugador": "YERI, VALENTIN", "equipoId": "eq-21", "goles": 1 },
+    { "jugador": "GARAY, MARTIN", "equipoId": "eq-46", "goles": 1 },
+    { "jugador": "CABRAL, JUAN", "equipoId": "eq-14", "goles": 1 },
+    { "jugador": "CABAÑA, MARTIN", "equipoId": "eq-25", "goles": 1 },
+    { "jugador": "MENDOZA, ADRIAN", "equipoId": "eq-25", "goles": 1 },
+    { "jugador": "CARRASCO, ALEJANDRO", "equipoId": "eq-7", "goles": 1 },
+    { "jugador": "CRISTO, ALEXIS", "equipoId": "eq-44", "goles": 1 },
+    { "jugador": "GONZALEZ, DANIEL", "equipoId": "eq-11", "goles": 1 },
+    { "jugador": "VELAZQUEZ, GERMAN", "equipoId": "eq-17", "goles": 1 },
+    { "jugador": "LALANDA, JORGE", "equipoId": "eq-11", "goles": 1 },
+    { "jugador": "SAUAN, LAUTARO", "equipoId": "eq-36", "goles": 1 },
+    { "jugador": "FLORES, PEDRO", "equipoId": "eq-36", "goles": 1 },
+    { "jugador": "SANCHEZ, NESTOR", "equipoId": "eq-6", "goles": 1 },
+    { "jugador": "NAVARRO, SANTIAGO", "equipoId": "eq-39", "goles": 1 },
+    { "jugador": "ACOSTA, MARTIN", "equipoId": "eq-8", "goles": 1 },
+    { "jugador": "MARTINEZ, FRANCO", "equipoId": "eq-5", "goles": 1 },
+    { "jugador": "MARTINEZ, NICOLAS", "equipoId": "eq-5", "goles": 1 },   
+    { "jugador": "OJEDA, JORDAN", "equipoId": "eq-4", "goles": 1 },
+    { "jugador": "GALEANO, ALEJANDRO", "equipoId": "eq-4", "goles": 1 },     
+    { "jugador": "RODRIGUEZ, SEBASTIAN", "equipoId": "eq-27", "goles": 1 },   
+    { "jugador": "VEGA, GUSTAVO", "equipoId": "eq-27", "goles": 1 },   
+    { "jugador": "ORTIZ, BRIAN", "equipoId": "eq-45", "goles": 1 },   
+    { "jugador": "GARAY, AGUSTIN", "equipoId": "eq-45", "goles": 1 },   
+    { "jugador": "GONZALEZ, SANTIAGO", "equipoId": "eq-1", "goles": 1 },  
+    { "jugador": "ACOSTA, NAHUEL", "equipoId": "eq-10", "goles": 1 },   
+    { "jugador": "YERI, EMMANUEL", "equipoId": "eq-32", "goles": 1 },   
+    { "jugador": "MARTINEZ, ISAIAS", "equipoId": "eq-43", "goles": 1 },
+    { "jugador": "FERNANDEZ, JAVIER", "equipoId": "eq-43", "goles": 1 },   
+    { "jugador": "FERREYRA, LEANDRO", "equipoId": "eq-43", "goles": 1 },   
+    { "jugador": "ALDECOA, BAUTISTA", "equipoId": "eq-47", "goles": 1 },   
+    { "jugador": "MOREYRA, ALEX", "equipoId": "eq-48", "goles": 1 },   
+    { "jugador": "ROLDAN, SEBASTIAN", "equipoId": "eq-40", "goles": 1 },   
+    { "jugador": "LOPEZ, LUCIANO", "equipoId": "eq-21", "goles": 1 },  
+    { "jugador": "AZOGARAY, BENJAMIN", "equipoId": "eq-12", "goles": 1 },
+    { "jugador": "VELAZQUEZ, FABIO", "equipoId": "eq-12", "goles": 1 },   
+    { "jugador": "BENTOS, FRANCO", "equipoId": "eq-50", "goles": 1 }, 
+    { "jugador": "MEGO, FRANCO", "equipoId": "eq-50", "goles": 1 },  
+    { "jugador": "CARRUEGO, JONATHAN", "equipoId": "eq-51", "goles": 1 },  
+    { "jugador": "NOGUERA, ELIAS", "equipoId": "eq-48", "goles": 1 },  
+    { "jugador": "BUSTAMANTE, ESTEFANO", "equipoId": "eq-14", "goles": 1 }, 
+    { "jugador": "LEDERHOS, FACUNDO", "equipoId": "eq-15", "goles": 1 },
+    { "jugador": "MONZON, ALAN", "equipoId": "eq-26", "goles": 1 },    
+    { "jugador": "GONZALEZ, ISAIAS", "equipoId": "eq-23", "goles": 1 },    
+    { "jugador": "QUIRICO JONATHAN ", "equipoId": "eq-18", "goles": 1 },  
+    { "jugador": "FRANCO, GIAN", "equipoId": "eq-18", "goles": 1 },    
+    { "jugador": "RODRIGUEZ, AUGUSTO", "equipoId": "eq-19", "goles": 1 },   
+    { "jugador": "MOREYRA, JOSE", "equipoId": "eq-19", "goles": 1 },  
+    { "jugador": "DIAZ, JUAN", "equipoId": "eq-26", "goles": 1 },
+    { "jugador": "MALATESTA, JUAN", "equipoId": "eq-3", "goles": 1 },   
+    { "jugador": "TABORDA, DAMIAN", "equipoId": "eq-40", "goles": 1 },  
+    { "jugador": "ACOSTA, DIEGO", "equipoId": "eq-45", "goles": 1 },  
+    { "jugador": "NUÑEZ, LUCAS", "equipoId": "eq-45", "goles": 1 },  
+    { "jugador": "VILLARROEL, SEBASTIAN", "equipoId": "eq-43", "goles": 1 },  
+    { "jugador": "BARRETO, MAURO", "equipoId": "eq-2", "goles": 1 },  
+    { "jugador": "GONZALEZ, LEANDRO", "equipoId": "eq-2", "goles": 1 },
+    { "jugador": "FERREYRA, BAUTISTA", "equipoId": "eq-48", "goles": 1 },  
+    { "jugador": "FABRICIUS, GIAN", "equipoId": "eq-3", "goles": 1 },   
+    { "jugador": "ALLENDE, ALEJANDRO", "equipoId": "eq-3", "goles": 1 },
+    { "jugador": "CASTRO, NICOLAS", "equipoId": "eq-46", "goles": 1 }, 
+    { "jugador": "MARTINEZ, JOAQUIN", "equipoId": "eq-15", "goles": 1 },
+    { "jugador": "MICHELENA, HERNAN", "equipoId": "eq-24", "goles": 1 },
+    { "jugador": "MONZON, CARLOS", "equipoId": "eq-49", "goles": 1 },
+    { "jugador": "QUIRICO, EZEQUIEL", "equipoId": "eq-42", "goles": 1 },
+    { "jugador": "ROLDAN, SEBASTIAN", "equipoId": "eq-42", "goles": 1 },
+    { "jugador": "BERTO, LUCIANO", "equipoId": "eq-42", "goles": 1 },
+    { "jugador": "SANCHEZ, LISANDRO", "equipoId": "eq-22", "goles": 1 },
+    { "jugador": "RIOS PEDRO", "equipoId": "eq-8", "goles": 1 }
+  ],
   "rondas": [
     {
       "id": "ronda-1",
@@ -398,8 +487,7 @@
           "golesB": 3
           }
         }
-      ],
-    "goleadores": []
+      ]
     },
     {
       "id": "ronda-2-perdedores",
@@ -514,7 +602,11 @@
           "equipoB": "eq-34",
           "fecha": "2026-12-7",
           "hora": "21:00",
-          "estado": "programado"        
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 1,
+            "golesB": 0
+          }              
         },
         {
           "id": "p-2-19",
@@ -522,7 +614,11 @@
           "equipoB": "eq-42",
           "fecha": "2026-12-7",
           "hora": "22:40",
-          "estado": "programado"        
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 1,
+            "golesB": 5
+          }       
         },
         {
           "id": "p-2-22",
@@ -540,8 +636,7 @@
           "hora": "21:00",
           "estado": "programado"        
         }
-      ],
-  "goleadores": []
+      ]
     },
         {
       "id": "ronda-2-ganadores",
@@ -667,7 +762,15 @@
           "equipoB": "eq-22",
           "fecha": "2026-12-7",
           "hora": "23:30",
-          "estado": "programado"
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 1,
+            "golesB": 1
+          },
+          "penales": {
+            "golesA": 3,
+            "golesB": 4
+          }       
         },
         {
           "id": "p-2-21",
@@ -675,7 +778,11 @@
           "equipoB": "eq-4",
           "fecha": "2026-12-7",
           "hora": "00:20",
-          "estado": "programado"
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 2,
+            "golesB": 1
+          }       
         },
         {
           "id": "p-2-23",
@@ -693,8 +800,7 @@
           "hora": "00:20",
           "estado": "programado"
         }
-      ],
-  "goleadores": []
+      ]
     }
   ]
 }

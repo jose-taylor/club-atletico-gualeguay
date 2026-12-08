@@ -26,8 +26,10 @@
   { "id": "eq-18", "nombre": "Villa Dominguez", "escudo": "assets/img/ESCUDOS TERMINADOS/VETERANOS/VILLA-DOMINGUEZ.png" },
   { "id": "eq-19", "nombre": "Delco imagen", "escudo": "assets/img/ESCUDOS TERMINADOS/VETERANOS/delco-imagen.png" },
   { "id": "eq-20", "nombre": "Veterinaria El Soberbio", "escudo": "assets/img/ESCUDOS TERMINADOS/VETERANOS/veterinaria-el-soberbio.png" },
-  { "id": "eq-21", "nombre": "Aguas Neve", "escudo": "" },
-  { "id": "eq-22", "nombre": "La virginia", "escudo": "" }
+  { "id": "eq-21", "nombre": "Aguas Neve", "escudo": "assets/img/ESCUDOS TERMINADOS/VETERANOS/AGUAS-NEVE.png" },
+  { "id": "eq-22", "nombre": "La virginia", "escudo": "assets/img/ESCUDOS TERMINADOS/VETERANOS/LA-VIRGINIA.png" },
+  { "id": "eq-23", "nombre": "Independiente FC", "escudo": "assets/img/ESCUDOS TERMINADOS/VETERANOS/INDEPENDIENTE-FC.png" },
+  { "id": "eq-24", "nombre": "Elasticos Favi - Kiosco Homero", "escudo": "assets/img/ESCUDOS TERMINADOS/VETERANOS/KIOSCO-HOMERO.png" }
   ],
   "rondas": [
         {
@@ -147,7 +149,11 @@
           "equipoB": "eq-7",
           "fecha": "2026-12-7",
           "hora": "21:50",
-          "estado": "programado"
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 5,
+            "golesB": 0
+          }       
         },
         {
           "id": "p-1-10",
@@ -159,8 +165,8 @@
         },
         {
           "id": "p-1-11",
-          "equipoA": "eq-11",
-          "equipoB": "eq-5",
+          "equipoA": "eq-24",
+          "equipoB": "eq-23",
           "fecha": "2026-12-8",
           "hora": "22:40",
           "estado": "programado"
