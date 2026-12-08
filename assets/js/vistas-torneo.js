@@ -158,8 +158,9 @@ export function vistaEquipos(torneo, profundidad) {
 }
 
 // --- Goleadores ---
-export function vistaGoleadores(torneo) {
+export function vistaGoleadores(torneo, profundidad) {
   const goleadores = goleadoresOrdenados(torneo);
   if (!goleadores.length) return estadoHTML("Aún no se cargaron goleadores.");
-  return "<h2>Goleadores</h2>" + tablaGoleadores(goleadores, mapaNombres(torneo.equipos));
+  return "<h2>Goleadores</h2>" + tablaGoleadores(
+    goleadores, mapaNombres(torneo.equipos), mapaEquipos(torneo.equipos), profundidad);
 }

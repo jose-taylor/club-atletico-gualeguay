@@ -197,13 +197,16 @@ test("tarjetaEquipo: fila con escudo, nombre y badge de estado", () => {
   assert.doesNotMatch(render.tarjetaEquipo(EQUIPOS.eq1, 0, null), /badge/);
 });
 
-test("tablaGoleadores: ordena por goles y resuelve el nombre del equipo", () => {
+test("tablaGoleadores: ordena por goles y muestra escudo y nombre del equipo", () => {
   const html = render.tablaGoleadores(
     [{ jugador: "A", equipoId: "eq1", goles: 2 }, { jugador: "B", equipoId: "eq2", goles: 7 }],
-    NOMBRES);
+    NOMBRES, EQUIPOS, 2);
   assert.match(html, /<th>Jugador<\/th><th>Equipo<\/th><th>Goles<\/th>/);
   assert.ok(html.indexOf("B") < html.indexOf("A"));
-  assert.match(html, /<td>Amistad FC<\/td>/);
+  assert.equal((html.match(/class="goleador-equipo"/g) || []).length, 2);
+  assert.match(html, /src="\.\.\/\.\.\/assets\/img\/equipos\/eq-1\.png"/);
+  assert.match(html, /<span class="goleador-equipo"><img class="equipo-escudo"[^>]*>Amistad FC<\/span>/);
+  assert.match(html, /<span class="goleador-equipo"><span class="equipo-escudo fallback"[^>]*>C<\/span>Centenario<\/span>/);
 });
 
 test("estadoHTML: distingue el estado de error", () => {

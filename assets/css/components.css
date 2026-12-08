@@ -492,6 +492,7 @@
   padding: var(--esp-3) var(--esp-4);
 }
 .tabla tr:nth-child(even) td { background: rgba(255, 255, 255, 0.04); }
+.goleador-equipo { display: inline-flex; align-items: center; }
 
 /* ===== Números cartel (Rye) =====
    La display del horario de Instalaciones (--font-numeros) sale de ahí y se

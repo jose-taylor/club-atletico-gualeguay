@@ -39,7 +39,7 @@ async function iniciar(panel, url) {
     const { torneo, otras, vista, ronda } = estado;
     if (vista === "fixture") return vistaFixture(torneo, profundidad, otras);
     if (vista === "equipos") return vistaEquipos(torneo, profundidad);
-    if (vista === "goleadores") return vistaGoleadores(torneo);
+    if (vista === "goleadores") return vistaGoleadores(torneo, profundidad);
     return vistaCuadro(torneo, ronda, profundidad);
   }
 
