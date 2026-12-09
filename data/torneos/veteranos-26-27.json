@@ -159,7 +159,7 @@
           "id": "p-1-10",
           "equipoA": "eq-18",
           "equipoB": "eq-3",
-          "fecha": "2026-12-8",
+          "fecha": "2026-12-10",
           "hora": "21:50",
           "estado": "programado"
         },
@@ -167,7 +167,7 @@
           "id": "p-1-11",
           "equipoA": "eq-24",
           "equipoB": "eq-23",
-          "fecha": "2026-12-8",
+          "fecha": "2026-12-10",
           "hora": "22:40",
           "estado": "programado"
         }

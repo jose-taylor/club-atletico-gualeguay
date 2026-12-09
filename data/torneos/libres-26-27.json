@@ -624,7 +624,7 @@
           "id": "p-2-22",
           "equipoA": "eq-44",
           "equipoB": "eq-5",
-          "fecha": "2026-12-8",
+          "fecha": "2026-12-10",
           "hora": "21:00",
           "estado": "programado"        
         },
@@ -632,7 +632,7 @@
           "id": "p-2-25",
           "equipoA": "eq-38",
           "equipoB": "eq-36",
-          "fecha": "2026-12-9",
+          "fecha": "2026-12-11",
           "hora": "21:00",
           "estado": "programado"        
         }
@@ -788,7 +788,7 @@
           "id": "p-2-23",
           "equipoA": "eq-39",
           "equipoB": "eq-27",
-          "fecha": "2026-12-8",
+          "fecha": "2026-12-10",
           "hora": "23:30",
           "estado": "programado"
         },
@@ -796,7 +796,7 @@
           "id": "p-2-24",
           "equipoA": "eq-19",
           "equipoB": "eq-1",
-          "fecha": "2026-12-8",
+          "fecha": "2026-12-10",
           "hora": "00:20",
           "estado": "programado"
         }
