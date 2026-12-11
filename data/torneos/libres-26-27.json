@@ -801,6 +801,48 @@
           "estado": "programado"
         }
       ]
+    },
+      {
+      "id": "ronda-3-perdedores",
+      "nombre": "3ª Ronda",
+      "zona": "perdedores",
+      "orden": 3,
+      "numero": 3,
+      "partidos": [
+        {
+          "id": "p-3-1",
+          "equipoA": "eq-17",
+          "equipoB": "eq-41",
+          "fecha": "2026-12-11",
+          "hora": "22:40",
+          "estado": "programado"
+        },
+        {
+          "id": "p-3-2",
+          "equipoA": "eq-51",
+          "equipoB": "eq-45",
+          "fecha": "2026-12-11",
+          "hora": "23:30",
+          "estado": "programado"
+        }
+      ]
+    },
+    {
+      "id": "ronda-3-ganadores",
+      "nombre": "3ª Ronda",
+      "zona": "ganadores",
+      "orden": 3,
+      "numero": 3,
+      "partidos": [
+        {
+          "id": "p-3-3",
+          "equipoA": "eq-36",
+          "equipoB": "eq-18",
+          "fecha": "2026-12-11",
+          "hora": "00:20",
+          "estado": "programado"
+        }
+      ]
     }
   ]
-}
+  }

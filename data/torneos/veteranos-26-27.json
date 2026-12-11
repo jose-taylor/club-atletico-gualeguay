@@ -170,6 +170,14 @@
           "fecha": "2026-12-10",
           "hora": "22:40",
           "estado": "programado"
+        },
+        {
+          "id": "p-1-12",
+          "equipoA": "eq-22",
+          "equipoB": "eq-17",
+          "fecha": "2026-12-11",
+          "hora": "21:50",
+          "estado": "programado"
         }
       ]
     }
