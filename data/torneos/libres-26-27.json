@@ -45,7 +45,7 @@
   { "id": "eq-38", "nombre": "EF-7", "escudo": "assets/img/ESCUDOS TERMINADOS/LIBRES/el-fortin.png" },
   { "id": "eq-39", "nombre": "Juveniles", "escudo": "assets/img/ESCUDOS TERMINADOS/LIBRES/juveniles.png" },
   { "id": "eq-40", "nombre": "Amigos FC", "escudo": "assets/img/ESCUDOS TERMINADOS/LIBRES/amigos.png" },
-  { "id": "eq-41", "nombre": "Supermercados Yaguane", "escudo": "assets/img/ESCUDOS TERMINADOS/LIBRES/yaguane.png" },
+  { "id": "eq-41", "nombre": "Superm. Yaguane", "escudo": "assets/img/ESCUDOS TERMINADOS/LIBRES/yaguane.png" },
   { "id": "eq-42", "nombre": "El 3er tiempo", "escudo": "assets/img/ESCUDOS TERMINADOS/LIBRES/el-3er-tiempo.png" },
   { "id": "eq-43", "nombre": "LG rodados", "escudo": "assets/img/ESCUDOS TERMINADOS/LIBRES/LG-rodados.png" },
   { "id": "eq-44", "nombre": "inmobiliaria de la casa", "escudo": "assets/img/ESCUDOS TERMINADOS/LIBRES/inmobiliari-de-la-casa.png" },
@@ -626,7 +626,11 @@
           "equipoB": "eq-5",
           "fecha": "2026-12-10",
           "hora": "21:00",
-          "estado": "programado"        
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 3,
+            "golesB": 2
+          }                 
         },
         {
           "id": "p-2-25",
@@ -634,7 +638,7 @@
           "equipoB": "eq-36",
           "fecha": "2026-12-11",
           "hora": "21:00",
-          "estado": "programado"        
+          "estado": "programado"
         }
       ]
     },
@@ -790,7 +794,11 @@
           "equipoB": "eq-27",
           "fecha": "2026-12-10",
           "hora": "23:30",
-          "estado": "programado"
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 1,
+            "golesB": 2
+          }   
         },
         {
           "id": "p-2-24",
@@ -798,7 +806,11 @@
           "equipoB": "eq-1",
           "fecha": "2026-12-10",
           "hora": "00:20",
-          "estado": "programado"
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 0,
+            "golesB": 1
+          }   
         }
       ]
     },
@@ -836,8 +848,8 @@
       "partidos": [
         {
           "id": "p-3-3",
-          "equipoA": "eq-36",
-          "equipoB": "eq-18",
+          "equipoA": "eq-3",
+          "equipoB": "eq-40",
           "fecha": "2026-12-11",
           "hora": "00:20",
           "estado": "programado"
