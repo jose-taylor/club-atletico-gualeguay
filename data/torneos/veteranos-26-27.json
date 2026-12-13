@@ -16,7 +16,6 @@
   { "id": "eq-8", "nombre": "LG construcciones", "escudo": "assets/img/ESCUDOS TERMINADOS/VETERANOS/LG-CONSTRUCC.png" },
   { "id": "eq-9", "nombre": "Kiosco Los Hermanitos", "escudo": "assets/img/ESCUDOS TERMINADOS/VETERANOS/kiosco-los-hermanitso.png" },
   { "id": "eq-10", "nombre": "Transportes Hercules", "escudo": "assets/img/ESCUDOS TERMINADOS/VETERANOS/transporte-hercules.png" },
-  { "id": "eq-11", "nombre": "La Tribuna", "escudo": "assets/img/ESCUDOS TERMINADOS/VETERANOS/la-tribuna-f5.png" },
   { "id": "eq-12", "nombre": "Corazon De Belen", "escudo": "assets/img/ESCUDOS TERMINADOS/VETERANOS/corazon-de-belen.png" },
   { "id": "eq-13", "nombre": "Gomeria Exequiel", "escudo": "assets/img/ESCUDOS TERMINADOS/VETERANOS/gomeria-exequiel.png" },
   { "id": "eq-14", "nombre": "Infinet", "escudo": "assets/img/ESCUDOS TERMINADOS/VETERANOS/infinet.png" },
@@ -31,6 +30,9 @@
   { "id": "eq-23", "nombre": "Independiente FC", "escudo": "assets/img/ESCUDOS TERMINADOS/VETERANOS/INDEPENDIENTE-FC.png" },
   { "id": "eq-24", "nombre": "Elasticos Favi - Kiosco Homero", "escudo": "assets/img/ESCUDOS TERMINADOS/VETERANOS/KIOSCO-HOMERO.png" }
   ],
+    "goleadores": [
+
+    ],
   "rondas": [
         {
       "id": "ronda-1",
@@ -161,7 +163,11 @@
           "equipoB": "eq-3",
           "fecha": "2026-12-10",
           "hora": "21:50",
-          "estado": "programado"
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 0,
+            "golesB": 4
+        }
         },
         {
           "id": "p-1-11",
@@ -171,8 +177,8 @@
           "hora": "22:40",
           "estado": "jugado",
           "resultado": {
-            "golesA": 1,
-            "golesB": 0
+            "golesA": 0,
+            "golesB": 1
           }       
         },
         {
@@ -184,7 +190,104 @@
           "estado": "programado"
         }
       ]
-    }
-  ],
-  "goleadores": []
+    },
+  {
+      "id": "ronda-2-perdedores",
+      "nombre": "2ª Ronda",
+      "zona": "perdedores",
+      "orden": 2,
+      "numero": 2,
+      "partidos": [
+        {
+          "id": "p-2-1",
+          "equipoA": "eq-10",
+          "equipoB": "eq-16",
+          "fecha": "2026-12-14",
+          "hora": "21:50",
+          "estado": "programado"
+        },
+        {
+          "id": "p-2-2",
+          "equipoA": "eq-2",
+          "equipoB": "eq-12",
+          "fecha": "2026-12-14",
+          "hora": "22:40",
+          "estado": "programado"
+        },
+        {
+          "id": "p-2-7",
+          "equipoA": "eq-4",
+          "equipoB": "eq-24",
+          "fecha": "2026-12-17",
+          "hora": "22:40",
+          "estado": "programado"
+        },
+        {
+          "id": "p-2-10",
+          "equipoA": "eq-18",
+          "equipoB": "eq-1",
+          "fecha": "2026-12-18",
+          "hora": "22:40",
+          "estado": "programado"
+        }
+      ]
+  },
+  {
+      "id": "ronda-2-ganadores",
+      "nombre": "2ª Ronda",
+      "zona": "ganadores",
+      "orden": 2,
+      "numero": 2,
+      "partidos": [
+        {
+          "id": "p-2-3",
+          "equipoA": "eq-6",
+          "equipoB": "eq-15",
+          "fecha": "2026-12-15",
+          "hora": "21:50",
+          "estado": "programado"
+        },
+        {
+          "id": "p-2-4",
+          "equipoA": "eq-8",
+          "equipoB": "eq-9",
+          "fecha": "2026-12-16",
+          "hora": "21:50",
+          "estado": "programado"
+        },
+        {
+          "id": "p-2-5",
+          "equipoA": "eq-7",
+          "equipoB": "eq-3",
+          "fecha": "2026-12-16",
+          "hora": "22:40",
+          "estado": "programado"
+        },
+        {
+          "id": "p-2-6",
+          "equipoA": "eq-19",
+          "equipoB": "eq-21",
+          "fecha": "2026-12-17",
+          "hora": "21:50",
+          "estado": "programado"
+        },
+        {
+          "id": "p-2-8",
+          "equipoA": "eq-13",
+          "equipoB": "eq-14",
+          "fecha": "2026-12-18",
+          "hora": "21:50",
+          "estado": "programado"
+        },
+        {
+          "id": "p-2-9",
+          "equipoA": "eq-23",
+          "equipoB": "eq-5",
+          "fecha": "2026-12-18",
+          "hora": "22:40",
+          "estado": "programado"
+        }
+      ]
+  }
+  ]
 }
