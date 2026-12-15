@@ -187,7 +187,11 @@
           "equipoB": "eq-17",
           "fecha": "2026-12-11",
           "hora": "21:50",
-          "estado": "programado"
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 0,
+            "golesB": 1
+          }
         }
       ]
     },
@@ -202,7 +206,7 @@
           "id": "p-2-1",
           "equipoA": "eq-10",
           "equipoB": "eq-16",
-          "fecha": "2026-12-14",
+          "fecha": "2026-12-21",
           "hora": "21:50",
           "estado": "programado"
         },
@@ -210,7 +214,7 @@
           "id": "p-2-2",
           "equipoA": "eq-2",
           "equipoB": "eq-12",
-          "fecha": "2026-12-14",
+          "fecha": "2026-12-21",
           "hora": "22:40",
           "estado": "programado"
         },
@@ -251,7 +255,7 @@
           "id": "p-2-4",
           "equipoA": "eq-8",
           "equipoB": "eq-9",
-          "fecha": "2026-12-16",
+          "fecha": "2026-12-22",
           "hora": "21:50",
           "estado": "programado"
         },
@@ -259,7 +263,7 @@
           "id": "p-2-5",
           "equipoA": "eq-7",
           "equipoB": "eq-3",
-          "fecha": "2026-12-16",
+          "fecha": "2026-12-22",
           "hora": "22:40",
           "estado": "programado"
         },

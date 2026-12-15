@@ -866,7 +866,7 @@
           "id": "p-3-4",
           "equipoA": "eq-14",
           "equipoB": "eq-20",
-          "fecha": "2026-12-14",
+          "fecha": "2026-12-21",
           "hora": "21:00",
           "estado": "programado"
         },
@@ -874,7 +874,7 @@
           "id": "p-3-6",
           "equipoA": "eq-6",
           "equipoB": "eq-37",
-          "fecha": "2026-12-14",
+          "fecha": "2026-12-21",
           "hora": "00:20",
           "estado": "programado"
         },
@@ -906,7 +906,7 @@
           "id": "p-3-11",
           "equipoA": "eq-15",
           "equipoB": "eq-10",
-          "fecha": "2026-12-16",
+          "fecha": "2026-12-22",
           "hora": "21:00",
           "estado": "programado"
         },
@@ -914,7 +914,7 @@
           "id": "p-3-13",
           "equipoA": "eq-9",
           "equipoB": "eq-25",
-          "fecha": "2026-12-16",
+          "fecha": "2026-12-22",
           "hora": "00:20",
           "estado": "programado"
         },
@@ -979,7 +979,7 @@
           "id": "p-3-5",
           "equipoA": "eq-18",
           "equipoB": "eq-27",
-          "fecha": "2026-12-14",
+          "fecha": "2026-12-21",
           "hora": "23:30",
           "estado": "programado"
         },
@@ -995,7 +995,7 @@
           "id": "p-3-12",
           "equipoA": "eq-43",
           "equipoB": "eq-11",
-          "fecha": "2026-12-16",
+          "fecha": "2026-12-22",
           "hora": "23:30",
           "estado": "programado"
         },
