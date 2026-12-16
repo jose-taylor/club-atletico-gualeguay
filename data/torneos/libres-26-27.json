@@ -69,7 +69,7 @@
     { "jugador": "CASTRO, NICOLAS", "equipoId": "eq-46", "goles": 2 },
     { "jugador": "PICCOLI, TOMAS", "equipoId": "eq-14", "goles": 2 },
     { "jugador": "ROMERO, RODRIGO", "equipoId": "eq-29", "goles": 2 },
-    { "jugador": "GONZALEZ, ANGEL", "equipoId": "eq-7", "goles": 2 },
+    { "jugador": "GONZALEZ, ANGEL", "equipoId": "eq-7", "goles": 3 },
     { "jugador": "MOREYRA, ADRIAN", "equipoId": "eq-17", "goles": 3 },
     { "jugador": "REYES BRUCHI, TOMAS", "equipoId": "eq-16", "goles": 2 },
     { "jugador": "ANDINO, JORGE", "equipoId": "eq-10", "goles": 2 },
@@ -78,7 +78,7 @@
     { "jugador": "TOLEDANO, CRISTIAN", "equipoId": "eq-20", "goles": 2 },
     { "jugador": "SCHEFFER, AYRTON", "equipoId": "eq-37", "goles": 2 },
     { "jugador": "BRAVO JOAQUIN", "equipoId": "eq-4", "goles": 2 },
-    { "jugador": "MORINICO MATEO", "equipoId": "eq-42", "goles": 2 },
+    { "jugador": "MORINICO MATEO", "equipoId": "eq-42", "goles": 3 },
     { "jugador": "MONZON, NICOLAS", "equipoId": "eq-38", "goles": 2 },
     { "jugador": "MARTINEZ, LEONEL", "equipoId": "eq-12", "goles": 1 },
     { "jugador": "YERI, VALENTIN", "equipoId": "eq-21", "goles": 1 },
@@ -122,7 +122,10 @@
     { "jugador": "ALDECOA, BAUTISTA", "equipoId": "eq-47", "goles": 1 },   
     { "jugador": "MOREYRA, ALEX", "equipoId": "eq-48", "goles": 1 },   
     { "jugador": "ROLDAN, SEBASTIAN", "equipoId": "eq-40", "goles": 1 },   
-    { "jugador": "LOPEZ, LUCIANO", "equipoId": "eq-21", "goles": 1 },  
+    { "jugador": "LOPEZ, LUCIANO", "equipoId": "eq-21", "goles": 1 },
+    { "jugador": "VERA, KEVIN", "equipoId": "eq-21", "goles": 1 }, 
+    { "jugador": "ROMERO, MAXIMILIANO", "equipoId": "eq-21", "goles": 1 },  
+    { "jugador": "YERI, ENZO", "equipoId": "eq-21", "goles": 1 },     
     { "jugador": "AZOGARAY, BENJAMIN", "equipoId": "eq-12", "goles": 1 },
     { "jugador": "VELAZQUEZ, FABIO", "equipoId": "eq-12", "goles": 1 },   
     { "jugador": "BENTOS, FRANCO", "equipoId": "eq-50", "goles": 1 }, 
@@ -151,7 +154,7 @@
     { "jugador": "MARTINEZ, JOAQUIN", "equipoId": "eq-15", "goles": 1 },
     { "jugador": "MICHELENA, HERNAN", "equipoId": "eq-24", "goles": 1 },
     { "jugador": "MONZON, CARLOS", "equipoId": "eq-49", "goles": 1 },
-    { "jugador": "QUIRICO, EZEQUIEL", "equipoId": "eq-42", "goles": 1 },
+    { "jugador": "QUIRICO, EZEQUIEL", "equipoId": "eq-42", "goles": 4 },
     { "jugador": "ROLDAN, SEBASTIAN", "equipoId": "eq-42", "goles": 1 },
     { "jugador": "BERTO, LUCIANO", "equipoId": "eq-42", "goles": 1 },
     { "jugador": "SANCHEZ, LISANDRO", "equipoId": "eq-22", "goles": 1 },
@@ -884,7 +887,11 @@
           "equipoB": "eq-8",
           "fecha": "2026-12-15",
           "hora": "21:00",
-          "estado": "programado"
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 1,
+            "golesB": 0
+          }
         },
         {
           "id": "p-3-8",
@@ -892,7 +899,11 @@
           "equipoB": "eq-2",
           "fecha": "2026-12-15",
           "hora": "22:40",
-          "estado": "programado"
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 3,
+            "golesB": 0
+          }
         },
         {
           "id": "p-3-10",
@@ -900,7 +911,11 @@
           "equipoB": "eq-42",
           "fecha": "2026-12-15",
           "hora": "00:20",
-          "estado": "programado"
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 1,
+            "golesB": 4
+          }
         },
         {
           "id": "p-3-11",
@@ -989,7 +1004,15 @@
           "equipoB": "eq-48",
           "fecha": "2026-12-15",
           "hora": "23:30",
-          "estado": "programado"
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 0,
+            "golesB": 0
+          },
+          "penales": {
+            "golesA": 3,
+            "golesB": 4
+          }
         },
         {
           "id": "p-3-12",
