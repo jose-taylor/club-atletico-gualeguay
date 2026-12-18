@@ -224,7 +224,11 @@
           "equipoB": "eq-24",
           "fecha": "2026-12-17",
           "hora": "22:40",
-          "estado": "programado"
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 4,
+            "golesB": 1
+          }
         },
         {
           "id": "p-2-10",
@@ -277,7 +281,11 @@
           "equipoB": "eq-21",
           "fecha": "2026-12-17",
           "hora": "21:50",
-          "estado": "programado"
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 1,
+            "golesB": 5
+          }
         },
         {
           "id": "p-2-8",
