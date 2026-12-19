@@ -293,7 +293,15 @@
           "equipoB": "eq-14",
           "fecha": "2026-12-18",
           "hora": "21:50",
-          "estado": "programado"
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 2,
+            "golesB": 2
+          },
+          "penales": {
+            "golesA": 4,
+            "golesB": 3
+          }
         },
         {
           "id": "p-2-9",
@@ -301,7 +309,11 @@
           "equipoB": "eq-5",
           "fecha": "2026-12-18",
           "hora": "22:40",
-          "estado": "programado"
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 0,
+            "golesB": 6
+          }
         }
       ]
   }

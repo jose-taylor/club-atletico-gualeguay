@@ -69,6 +69,9 @@
     { "jugador": "CASTRO, NICOLAS", "equipoId": "eq-46", "goles": 2 },
     { "jugador": "PICCOLI, TOMAS", "equipoId": "eq-14", "goles": 2 },
     { "jugador": "ROMERO, RODRIGO", "equipoId": "eq-29", "goles": 2 },
+    { "jugador": "MATOS, NICOLAWS", "equipoId": "eq-29", "goles": 1 },
+    { "jugador": "BLANCO, BENJAMIN", "equipoId": "eq-29", "goles": 1 },
+    { "jugador": "ESTIGARRIBIA, GONZALO", "equipoId": "eq-29", "goles": 1 },
     { "jugador": "GONZALEZ, ANGEL", "equipoId": "eq-7", "goles": 3 },
     { "jugador": "MOREYRA, ADRIAN", "equipoId": "eq-17", "goles": 3 },
     { "jugador": "REYES BRUCHI, TOMAS", "equipoId": "eq-16", "goles": 3 },
@@ -137,13 +140,16 @@
     { "jugador": "NOGUERA, ELIAS", "equipoId": "eq-48", "goles": 1 },  
     { "jugador": "BUSTAMANTE, ESTEFANO", "equipoId": "eq-14", "goles": 1 }, 
     { "jugador": "LEDERHOS, FACUNDO", "equipoId": "eq-15", "goles": 1 },
-    { "jugador": "MONZON, ALAN", "equipoId": "eq-26", "goles": 1 },    
-    { "jugador": "GONZALEZ, ISAIAS", "equipoId": "eq-23", "goles": 1 },    
+    { "jugador": "MONZON, ALAN", "equipoId": "eq-26", "goles": 1 },   
+    { "jugador": "DIAZ, JUAN", "equipoId": "eq-26", "goles": 1 },
+    { "jugador": "ORTIZ, ALAN", "equipoId": "eq-26", "goles": 1 },
+    { "jugador": "FERREYRA, BAUTISTA", "equipoId": "eq-26", "goles": 1 },
+    { "jugador": "GONZALEZ, ISAIAS", "equipoId": "eq-23", "goles": 1 },
+    { "jugador": "MEDINA, RODRIGO", "equipoId": "eq-23", "goles": 2 },    
     { "jugador": "QUIRICO JONATHAN ", "equipoId": "eq-18", "goles": 1 },  
     { "jugador": "FRANCO, GIAN", "equipoId": "eq-18", "goles": 1 },    
     { "jugador": "RODRIGUEZ, AUGUSTO", "equipoId": "eq-19", "goles": 1 },   
     { "jugador": "MOREYRA, JOSE", "equipoId": "eq-19", "goles": 1 },  
-    { "jugador": "DIAZ, JUAN", "equipoId": "eq-26", "goles": 1 },
     { "jugador": "MALATESTA, JUAN", "equipoId": "eq-3", "goles": 1 },   
     { "jugador": "TABORDA, DAMIAN", "equipoId": "eq-40", "goles": 1 },  
     { "jugador": "VILLARROEL, SEBASTIAN", "equipoId": "eq-43", "goles": 1 },  
@@ -155,6 +161,7 @@
     { "jugador": "CASTRO, NICOLAS", "equipoId": "eq-46", "goles": 1 }, 
     { "jugador": "MARTINEZ, JOAQUIN", "equipoId": "eq-15", "goles": 1 },
     { "jugador": "MICHELENA, HERNAN", "equipoId": "eq-24", "goles": 1 },
+    { "jugador": "DERI, OCTAVIO", "equipoId": "eq-24", "goles": 1 },
     { "jugador": "MONZON, CARLOS", "equipoId": "eq-49", "goles": 1 },
     { "jugador": "QUIRICO, EZEQUIEL", "equipoId": "eq-42", "goles": 4 },
     { "jugador": "ROLDAN, SEBASTIAN", "equipoId": "eq-42", "goles": 1 },
@@ -957,7 +964,15 @@
           "equipoB": "eq-23",
           "fecha": "2026-12-18",
           "hora": "21:00",
-          "estado": "programado"
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 2,
+            "golesB": 2
+          },
+          "penales": {
+            "golesA": 3,
+            "golesB": 4
+          }
         },
         {
           "id": "p-3-18",
@@ -965,7 +980,11 @@
           "equipoB": "eq-19",
           "fecha": "2026-12-18",
           "hora": "23:30",
-          "estado": "programado"
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 2,
+            "golesB": 0
+          }
         },
         {
           "id": "p-3-19",
@@ -973,7 +992,11 @@
           "equipoB": "eq-44",
           "fecha": "2026-12-18",
           "hora": "00:20",
-          "estado": "programado"
+          "estado": "jugado",
+          "resultado": {
+            "golesA": 3,
+            "golesB": 0
+          }
         }
       ]
     },
